@@ -1,0 +1,13 @@
+{
+  "Student": [
+    "facebook",
+    "instagram",
+    "netflix",
+    "jiohotstar"
+  ],
+  "Faculty": [
+    "gaming",
+    "tiktok"
+  ],
+  "Admin": []
+}
