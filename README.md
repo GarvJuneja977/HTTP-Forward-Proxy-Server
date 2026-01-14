@@ -46,7 +46,7 @@ URL filtering, and real-time analytics.
 1. Clone the repository:
 ```bash
 git clone https://github.com/GarvJuneja977/HTTP-Forward-Proxy-Server.git
-cd Caching_Proxy_Server
+cd HTTP-Forward-Proxy-Server
 ```
 
 2. Create and activate a Virtual environment:
