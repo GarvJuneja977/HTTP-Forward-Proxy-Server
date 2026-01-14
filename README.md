@@ -45,7 +45,7 @@ URL filtering, and real-time analytics.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/tripathipalak267-ai/Caching_Proxy_Server.git
+git clone https://github.com/GarvJuneja977/HTTP-Forward-Proxy-Server.git
 cd Caching_Proxy_Server
 ```
 
